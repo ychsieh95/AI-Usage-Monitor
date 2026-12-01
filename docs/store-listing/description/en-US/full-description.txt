@@ -1,0 +1,27 @@
+AI Usage Monitor shows how much of your AI coding subscriptions you have left: Claude Code, Codex, Gemini, and Grok. Each provider card shows its usage limits with reset countdowns, credits, and auto-reload status, and a home-screen widget and notifications keep you informed without opening the app.
+
+Key features:
+
+• See the remaining or used percentage, reset countdown, and time-elapsed marker for every limit window
+• Get a burn-rate warning that projects when you will run out at your current pace
+• Check prepaid credits, extra-usage spend against its cap, and auto-reload status
+• Review usage history charts for the last 30 minutes up to 30 days, and export them as PNG or JPG images
+• Set card colors, low-remaining thresholds, and reset notifications for each provider
+• Refresh automatically while the app is open and in the background
+• Reorder provider cards for the dashboard and widget
+• Add a home-screen widget in text or progress-bar mode
+• Keep every signed-in provider's limits in an optional always-on notification
+• Use the app in English or Traditional Chinese, with System, Light, or Dark themes
+
+Privacy-focused:
+
+• No ads, analytics, crash reporting, or server of its own
+• Connects only to the sign-in and usage servers of the providers you sign in to
+• Sign-in happens on each provider's own page; the app never sees your password
+• OAuth tokens are encrypted with a key held in the Android Keystore and excluded from backup and device transfer
+• Usage history stays on the device for 30 days and is deleted when you sign out of that provider
+• The app does not read, send, or store your conversations, prompts, code, or files
+
+Usage figures come from the same unofficial endpoints the official command-line tools use, so they can change without notice. When a response can't be read, the card shows an error and keeps the last good reading. Gemini usage is available for Google Workspace and Gemini Code Assist accounts.
+
+This is an independent project and is not affiliated with Anthropic, OpenAI, Google, or xAI. Requires Android 9 or later.

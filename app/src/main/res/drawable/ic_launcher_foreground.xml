@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Whole mark scaled to sit inside launcher masks with breathing room. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+        <!-- Four unequal provider-colored ranges on one continuous meter. -->
+        <path
+            android:fillColor="#A986E8"
+            android:pathData="M54,22.5 A31.5,31.5 0,0 1,81.28,38.25 L73.49,42.75 A22.5,22.5 0,0 0,54,31.5 Z" />
+        <path
+            android:fillColor="#56D5C9"
+            android:pathData="M81.28,38.25 A31.5,31.5 0,0 1,74.25,78.13 L68.46,71.24 A22.5,22.5 0,0 0,73.49,42.75 Z" />
+        <path
+            android:fillColor="#72A7FF"
+            android:pathData="M74.25,78.13 A31.5,31.5 0,0 1,22.98,48.53 L31.84,50.09 A22.5,22.5 0,0 0,68.46,71.24 Z" />
+        <path
+            android:fillColor="#FF956F"
+            android:pathData="M22.98,48.53 A31.5,31.5 0,0 1,54,22.5 L54,31.5 A22.5,22.5 0,0 0,31.84,50.09 Z" />
+        <path
+            android:fillColor="#15131F"
+            android:pathData="M54,31.5 A22.5,22.5 0,1 1,54,76.5 A22.5,22.5 0,1 1,54,31.5" />
+
+        <!-- Monospaced AI monogram, centered at (54,54). -->
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:scaleX="0.89"
+            android:scaleY="0.89">
+            <path
+                android:fillColor="#FAF9FF"
+                android:fillType="evenOdd"
+                android:pathData="M38,66 L44.5,42 L49.5,42 L55,66 L50.2,66 L48.9,60 L43.7,60 L42.5,66 Z M44.8,55.5 L48,55.5 L46.5,48 Z" />
+            <path
+                android:fillColor="#FAF9FF"
+                android:pathData="M57,42 L70,42 L70,46 L65.5,46 L65.5,62 L70,62 L70,66 L57,66 L57,62 L61.5,62 L61.5,46 L57,46 Z" />
+        </group>
+    </group>
+</vector>

@@ -1,0 +1,34 @@
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio and IntelliJ
+*.iml
+.idea/
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+debug-keystore.properties
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug-only screenshot entry point. Release builds do not merge this manifest. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Runs in its own process so UsageMonitorApp skips tokens, polling, notifications, and WorkManager. -->
+        <activity
+            android:name=".ScreenshotDemoActivity"
+            android:exported="true"
+            android:process=":screenshot"
+            android:theme="@style/Theme.AIUsageMonitor">
+            <intent-filter>
+                <action android:name="cc.holey.aiusagemonitor.SCREENSHOT" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

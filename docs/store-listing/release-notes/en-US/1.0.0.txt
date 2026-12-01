@@ -1,0 +1,1 @@
+First production release of AI Usage Monitor. See Claude Code, Codex, Gemini, and Grok usage limits, reset countdowns, credits, and auto-reload status in one place, with usage history charts, a home-screen widget, an always-on notification, per-provider card settings, an About page, and English and Traditional Chinese. No ads or tracking.
