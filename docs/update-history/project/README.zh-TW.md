@@ -10,6 +10,10 @@
 
 在 `docs/CONTRIBUTING.md` 新增「Release builds」章節，摘要說明所有管道共用的發行步驟、各版本封存資料夾、共用的商店截圖與發行說明資料夾，並在其 UI 合約檔案清單中加入 `ui/UsageText.kt`。
 
+### Google Play 商店連結
+
+在 `README.md` 與 `README.zh-TW.md` 加入 Google Play 徽章、官方「立即前往 Google Play 下載」徽章圖片與已上架應用程式頁面的連結，並在 GitHub 儲存庫說明中提及 Google Play。
+
 ### 合併發行指示
 
 將 `AGENTS.md` 與 `AGENTS.zh-TW.md` 中分開的封閉測試、公開測試與正式版發行章節合併為適用於所有管道的單一「發行建置」章節。現在須與版本名稱及版本代碼一併確認發行管道，發行提交訊息也須註明管道。

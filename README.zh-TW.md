@@ -1,12 +1,14 @@
 # AI Usage Monitor
 
-[![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/about/versions/pie) [![CI](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml)
+[![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/about/versions/pie) [![CI](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml) [![Google Play](https://img.shields.io/badge/Google_Play-AI_Usage_Monitor-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=cc.holey.aiusagemonitor)
 
 [English](README.md) | [繁體中文（台灣）](README.zh-TW.md)
 
 AI Usage Monitor 是一款 Android 應用程式，顯示你的 AI 程式開發訂閱還剩下多少用量，支援 **Claude Code**、**Codex**、**Gemini** 與 **Grok**。每張服務卡片會顯示用量限制與重置倒數、點數及自動儲值狀態。透過主畫面小工具與通知，不必開啟應用程式也能掌握狀況。
 
 本應用程式只會連線到各服務提供者自己的登入與用量伺服器，不含廣告、分析或追蹤功能。本專案與 Anthropic、OpenAI、Google 或 xAI 無關聯。
+
+<a href="https://play.google.com/store/apps/details?id=cc.holey.aiusagemonitor"><img alt="立即前往 Google Play 下載" src="https://play.google.com/intl/en_us/badges/static/images/badges/zh-tw_badge_web_generic.png" height="80"></a>
 
 ## 功能特色
 

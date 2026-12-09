@@ -1,12 +1,14 @@
 # AI Usage Monitor
 
-[![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/about/versions/pie) [![CI](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml)
+[![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/about/versions/pie) [![CI](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/ychsieh95/AI-Usage-Monitor/actions/workflows/ci.yml) [![Google Play](https://img.shields.io/badge/Google_Play-AI_Usage_Monitor-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=cc.holey.aiusagemonitor)
 
 [English](README.md) | [繁體中文（台灣）](README.zh-TW.md)
 
 AI Usage Monitor is an Android app that shows how much of your AI coding subscriptions you have left: **Claude Code**, **Codex**, **Gemini**, and **Grok**. Each provider card shows its usage limits with reset countdowns, credits, and auto-reload status. A home-screen widget and notifications keep you informed without opening the app.
 
 The app talks only to each provider's own sign-in and usage servers. It has no ads, analytics, or tracking, and this project is not affiliated with Anthropic, OpenAI, Google, or xAI.
+
+<a href="https://play.google.com/store/apps/details?id=cc.holey.aiusagemonitor"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
 
 ## Features
 

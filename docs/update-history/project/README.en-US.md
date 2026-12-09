@@ -10,6 +10,10 @@ Adds a "Git commit messages" section to `AGENTS.md` and `AGENTS.zh-TW.md`: commi
 
 Adds a "Release builds" section to `docs/CONTRIBUTING.md` summarizing the shared release steps for every track, the per-version archive folder, the shared store screenshots, and the release notes folder, and adds `ui/UsageText.kt` to its list of UI contract files.
 
+### Google Play listing link
+
+Adds a Google Play badge, the official "Get it on Google Play" badge image, and a link to the published app listing to `README.md` and `README.zh-TW.md`, and mentions Google Play in the GitHub repository description.
+
 ### Merged release instructions
 
 Combines the separate closed testing, open testing, and production release sections of `AGENTS.md` and `AGENTS.zh-TW.md` into one "Release builds" section that applies to every track. The release track now has to be confirmed along with the version name and code, and the release commit message names the track.
