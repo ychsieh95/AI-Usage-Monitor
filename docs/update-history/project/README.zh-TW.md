@@ -14,6 +14,10 @@
 
 在 `README.md` 與 `README.zh-TW.md` 加入 Google Play 徽章、官方「立即前往 Google Play 下載」徽章圖片與已上架應用程式頁面的連結，並在 GitHub 儲存庫說明中提及 Google Play。
 
+### 使用 Codex 處理圖片
+
+`CLAUDE.md` 現在說明 Claude Code 可透過 `codex exec` 將圖片處理交給 Codex，且必須在回報任務完成前檢查每張產出的圖片。
+
 ### 合併發行指示
 
 將 `AGENTS.md` 與 `AGENTS.zh-TW.md` 中分開的封閉測試、公開測試與正式版發行章節合併為適用於所有管道的單一「發行建置」章節。現在須與版本名稱及版本代碼一併確認發行管道，發行提交訊息也須註明管道。
