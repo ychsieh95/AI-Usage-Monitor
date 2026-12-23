@@ -15,6 +15,9 @@ captures/
 .cxx/
 *.hprof
 
+# Deploy settings
+.env
+
 # Signing keys and credentials
 *.jks
 *.keystore

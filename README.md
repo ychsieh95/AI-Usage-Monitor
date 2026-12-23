@@ -85,6 +85,10 @@ Google Play release builds are Android App Bundles signed with the Play upload k
 
 The app requires Android 9 (API 28) or later.
 
+### Website update history
+
+The [update history page](https://holey.cc/Tools/AiUsageMonitor/History) on holey.cc reads copies of both app history files. After a release, copy `.env.example` to `.env` and fill it in if you have not done so, then run `bash tools/sync-history.sh` to copy the files to the local HoleyCC project and the server. It shows what it will do and asks first; add `-n` to only check and compare. It needs SSH access to the server.
+
 ## Project layout
 
 ```text

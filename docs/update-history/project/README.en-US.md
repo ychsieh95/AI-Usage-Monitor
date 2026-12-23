@@ -54,6 +54,10 @@ Adds `docs/store-listing/README.md` and its Traditional Chinese translation `REA
 
 Renames the first release from 0.1.0 to 1.0.0 (version code unchanged at 1): updates `versionName` in `version.properties`, the released history headings, the release-notes file names under `docs/store-listing/release-notes/`, and the version examples in `AGENTS.md`, `AGENTS.zh-TW.md`, and both store listing READMEs.
 
+### Website update history sync script
+
+Adds `tools/sync-history.sh`, which copies both app history files to the HoleyCC project and the holey.cc server, verifies them, and checks that the live update history page shows the newest released version. The server and folders come from an ignored `.env` file, described by `.env.example`, and both READMEs explain how to use it.
+
 ## 1.0.0 (2026-11-23)
 
 ### Always-on notification documentation and tests

@@ -54,6 +54,10 @@
 
 將第一個發行版本從 0.1.0 改名為 1.0.0（版本代碼維持 1）：更新 `version.properties` 中的 `versionName`、已發行記錄的版本標題、`docs/store-listing/release-notes/` 下的發行說明檔名，以及 `AGENTS.md`、`AGENTS.zh-TW.md` 與兩份商店資訊 README 中的版本範例。
 
+### 網站更新紀錄同步指令稿
+
+新增 `tools/sync-history.sh`，將兩份應用程式記錄檔複製到 HoleyCC 專案與 holey.cc 伺服器、驗證檔案，並檢查線上的更新紀錄頁面是否顯示最新的已發行版本。伺服器與資料夾設定取自不納入版本控制的 `.env`，格式請見 `.env.example`；兩份 README 皆說明使用方式。
+
 ## 1.0.0 (2026-11-23)
 
 ### 常駐通知文件與測試

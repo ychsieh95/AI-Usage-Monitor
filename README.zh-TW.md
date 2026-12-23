@@ -85,6 +85,10 @@ Google Play 發行建置為以 Play 上傳金鑰簽署的 Android App Bundle，�
 
 需要 Android 9（API 28）以上版本。
 
+### 網站更新紀錄
+
+holey.cc 的[更新紀錄頁面](https://holey.cc/Tools/AiUsageMonitor/History/zh-tw)會讀取兩份應用程式記錄檔的副本。發行後，若尚未設定，請先將 `.env.example` 複製為 `.env` 並填入設定，再執行 `bash tools/sync-history.sh`，將檔案複製到本機的 HoleyCC 專案與伺服器。指令稿會先列出要執行的動作並詢問；加上 `-n` 則只檢查與比較。需要可透過 SSH 存取伺服器。
+
 ## 專案結構
 
 ```text
